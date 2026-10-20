@@ -2,6 +2,7 @@
 - `VersionedSchema` and `SchemaMigrationPlan` from day one.
 - Never `fatalError` when the store fails to open.
 - A migration test against the last released build's store.
+- A checked-in fixture store for every schema version, with synthetic rows only, opened through the versioned container on every test run. When versioning is added to an app that already has data, V1 is usually the live model types; a comment beside the models says so, and V1 is frozen into nested copies before the next stored change. [Breathe]
 - Recorded history is append-only.
 - Backup/export early, with a completeness test.
 - No silent `try? context.save()`.

@@ -1,6 +1,7 @@
 What changed on `main`, newest first, derived from `CHANGELOG.md`. Every merge adds its entry there first, then here.
 
 ### 2026-10-20
+- **Added:** standard §4, a checked-in fixture store for every schema version, opened through the versioned container on every test run, and a comment beside the models when V1 points at the live model types. (b06cb12)
 - **Added:** `tools/tool-usage-report.py`, which counts what a Claude Code setup actually uses, from its session transcripts. (ecec461)
 - **Added:** `SETUP.md`, everything a fresh Mac needs for the process (accounts, apps, command-line tools, MCP servers, claude.ai connectors, plugins, hooks, permissions), each marked required, situational or optional from transcript usage; see [[Fresh setup|Fresh-setup]]. (7495f4d)
 - **Added:** `install.sh` checks the prerequisites and warns about missing ones, and links the four built reviewers into `~/.claude/agents`, which had been linked by hand. (7495f4d)

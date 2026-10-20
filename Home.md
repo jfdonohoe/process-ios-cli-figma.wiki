@@ -1,4 +1,4 @@
-**Describes:** [process-ios-cli-figma](https://github.com/jfdonohoe/process-ios-cli-figma), branch `main` @ `ecec461` (2026-10-20). The repository is authoritative; this wiki is a synthesis of it. Use the sidebar to navigate.
+**Describes:** [process-ios-cli-figma](https://github.com/jfdonohoe/process-ios-cli-figma), branch `main` @ `b06cb12` (2026-10-20). The repository is authoritative; this wiki is a synthesis of it. Use the sidebar to navigate.
 
 A working process for designing and building iOS apps with Claude Code from the terminal, with Figma as the design source: Figma-driven design, Xcode builds and tests through XcodeBuildMCP and `xcodebuild`, simulator demo state for accurate screenshots, specialist reviewer agents with measured benchmarks, hooks for the rules that must always hold, and the practices that keep token cost down.
 
