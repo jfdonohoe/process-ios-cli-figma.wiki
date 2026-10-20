@@ -1,0 +1,6 @@
+- `release-readiness-checker` and `accessibility-reviewer` are static checks: the items they list as by hand (Figma Production, the wiki stamp, App Store privacy answers, VoiceOver and the largest text size on a device) still need a person.
+- `sim-drive.py` assumes an iPhone 16-class bezel at default zoom; re-measure for other devices.
+- Eval run outputs are not in the repository.
+- Project-specific specialist agents, such as RingKit's, live with their project or in `~/.claude/agents`, not in this repository.
+- `install.sh` links `claude/CLAUDE.md` over the global `~/.claude/CLAUDE.md`; it is the reference developer's own rules, so adapt it before relying on it.
+- The lint and build-gate hooks are opt-in and not yet enabled in Sets or Breathe. Hooks added to settings take effect from the next session.

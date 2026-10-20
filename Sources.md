@@ -1,0 +1,8 @@
+- Home, Figma, Simulator demo state, Agents, Data/SwiftUI/testing, Reviews and checklists, Versioning, Project wiki rule, Keeping token cost down: `standard/ios-project-standard.md` (§0–§12).
+- Getting started and Repository layout: `README.md`, `install.sh`, `standard/ios-setup.template.md` and `SETUP.md`.
+- Fresh setup: `SETUP.md` and `tools/tool-usage-report.py`.
+- Tools: `tools/README.md`.
+- `splitaudit` summary: `standard/splitaudit.md`.
+- Known limitations: `standard/ios-project-standard.md` §3.3–§3.4, `tools/sim-drive.py`, `install.sh`, `.gitignore`.
+- Guardrails and quality gates, Evaluating the process: `standard/ios-project-standard.md` §13–§14, `hooks/ios-guard.sh`, `hooks/swift-lint.sh`, `hooks/build-gate.sh`, `hooks/preview-candidate.sh`, `tools/preview-candidates-report.sh`, `tests/hooks-test.sh`.
+- Changelog: `CHANGELOG.md`.

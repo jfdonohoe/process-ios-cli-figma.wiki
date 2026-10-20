@@ -1,0 +1,9 @@
+- **`git init` before the first line of code.** Commit small and often, and before every major change.
+- **`.gitignore`** Xcode user data, DerivedData, build products and secrets. Ignore only `.claude/settings.local.json`, never all of `.claude/`, so agents are versioned with the code.
+- **Top-level folders:** `_reports/` (dated reviews, audits, regression registry), `design/` (the `.fig` export), `images/` (source artwork).
+- **A project wiki from day one:** a GitHub wiki for a public repository, a Google Doc for a private one.
+- **One source of truth for project settings:** `project.yml` or the `.xcodeproj`, never both drifting.
+- **Pick the bundle ID once:** `<bundle prefix>.<app>`, with the prefix from Your setup.
+- **Swift 6 language mode with strict concurrency** from the start.
+- **Folder layout:** `App/ Models/ Persistence/ Services/ Views/` plus a unit-test target.
+- **Project CLAUDE.md** holds the stack, the exact build and test command, the simulator, the Figma file key, the release steps and a growing known-pitfalls list.

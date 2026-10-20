@@ -1,0 +1,8 @@
+- **Build screens from Components only.** A screen is instances with properties set; new building blocks go into Components first.
+- **`Theme.swift` and Figma variables match one to one;** a new token goes into both in the same piece of work.
+- **Colour meanings are rules,** recorded the first time they come up.
+- **Use iOS semantic colours, not hex:** text, backgrounds and separators bind to variables named for the iOS system colours (`label`, `secondaryLabel`, `systemGroupedBackground`, `separator`); only brand colours live in `Theme.swift`.
+- **Change components safely:** take a render signature of every Production screen first, diff after each step, and roll back on any difference.
+- **Instance-swap gotchas:** a swapped nested instance keeps the slot's size and can't be resized or moved from the API, so swappable icons are square 24 × 24 canvases and size differences use variants. `maxWidth` can't be overridden on instances, so it is set in the component.
+- **Icons are SF Symbol vectors,** never screenshot crops (see [[Tools]]).
+- **Release:** a full release commit includes a fresh `.fig` export at `design/<App>-App-Screens.fig`, made in the Figma app and checked for age, signature and size.

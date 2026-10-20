@@ -1,0 +1,15 @@
+- **`standard/ios-project-standard.md`**: the standard, the single source of truth.
+- **`standard/ios-splash-standard.md`**: splash and launch-screen rules and verification.
+- **`standard/splitaudit.md`**: the deep multi-area audit procedure.
+- **`standard/ios-setup.template.md`**: the per-developer values; `install.sh` copies it to `~/.claude/ios-setup.local.md`.
+- **`standard/ios-project-standard.ledger`**: every candidate practice the developer was asked about, with the answer.
+- **`SETUP.md`**: what a fresh machine needs for the process, and how to audit an existing setup.
+- **`CHANGELOG.md`**: what each merge to `main` changed, dated and naming its commits; the [[Changelog]] page is derived from it.
+- **`claude/CLAUDE.md`**: an example global CLAUDE.md, the reference developer's own rules, kept short.
+- **`skills/`**: `/ios-project-standard` (gap check by section) and `/ios-version` (version suggestion).
+- **`hooks/`**: SessionStart, PreToolUse, PostToolUse and Stop hooks that keep the standard in view and enforce its gates, plus `settings-hooks.json`.
+- **`tools/`**: the simulator driver, the SF Symbol vector pipeline, the Figma frame-spec export for `design-sync-reviewer`, the contrast-ratio helper for `accessibility-reviewer`, the preview-tracker report and the tool-usage audit.
+- **`agents/global/`**: `dead-code-finder` and `review-agent-evaluator`.
+- **`agents/ios-baseline/`**: the baseline reviewer set to copy into a new app, plus the built additions `schema-migration-reviewer`, `design-sync-reviewer`, `release-readiness-checker` and `accessibility-reviewer`.
+- **`agent-evals/`**: seeded-defect benchmarks for the agents. Run outputs are not committed.
+- **`tests/hooks-test.sh`**: fixed-input tests for every hook.
